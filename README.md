@@ -109,7 +109,7 @@ COM10 保持连接，终端显示实际 RT-Thread 输出。动图依次展示 Ag
 
 ## 下载与安装
 
-以下链接可直接下载 **v3.24.0**。Ubuntu 用户推荐安装与系统架构匹配的 `.deb` 包，可运行 `dpkg --print-architecture` 确认架构。
+以下链接可直接下载 **v3.25.0**。Ubuntu 用户推荐安装与系统架构匹配的 `.deb` 包，可运行 `dpkg --print-architecture` 确认架构。
 
 | 系统 | 下载 |
 | --- | --- |
@@ -120,7 +120,7 @@ COM10 保持连接，终端显示实际 RT-Thread 输出。动图依次展示 Ag
 - **Windows**：运行 EXE 安装包，按向导完成安装。安装程序可引导安装 WebView2。需要通过软件分发工具批量部署时，使用 MSI 安装包。
 - **Ubuntu**：用 `sudo apt install ./<文件名>.deb` 安装。如果应用提示串口权限不足，可在应用内将当前用户加入 `dialout`，注销并重新登录后生效。
 
-已安装用户可通过「关于 → 检查更新」获取新版。旧安装包匹配时，应用会优先尝试经过校验的差量更新，必要时回退到完整安装包。[查看所有版本](https://github.com/LiWeny16/rk-serial-releases/releases)
+v3.25.0 起可在「设置 → 关于」检查更新。较早的版本可从工具栏「关于」进入更新检查。旧安装包匹配时，应用会优先尝试经过校验的差量更新，必要时回退到完整安装包。[查看所有版本](https://github.com/LiWeny16/rk-serial-releases/releases)
 
 ## 架构与日志分层
 
@@ -186,7 +186,7 @@ rk-serial 在 **@吴镜** 提供的 Skills 基础上开发。感谢 **@周潼**�
 
 本仓库提供公开下载与版本说明。
 
-[windows-exe]: https://github.com/LiWeny16/rk-serial-releases/releases/download/v3.24.0/rk-serial_3.24.0_x64-setup.exe
-[windows-msi]: https://github.com/LiWeny16/rk-serial-releases/releases/download/v3.24.0/rk-serial_3.24.0_x64_en-US.msi
-[ubuntu-amd64-deb]: https://github.com/LiWeny16/rk-serial-releases/releases/download/v3.24.0/rk-serial_3.24.0_amd64.deb
-[ubuntu-arm64-deb]: https://github.com/LiWeny16/rk-serial-releases/releases/download/v3.24.0/rk-serial_3.24.0_arm64.deb
+[windows-exe]: https://github.com/LiWeny16/rk-serial-releases/releases/download/v3.25.0/rk-serial_3.25.0_x64-setup.exe
+[windows-msi]: https://github.com/LiWeny16/rk-serial-releases/releases/download/v3.25.0/rk-serial_3.25.0_x64_en-US.msi
+[ubuntu-amd64-deb]: https://github.com/LiWeny16/rk-serial-releases/releases/download/v3.25.0/rk-serial_3.25.0_amd64.deb
+[ubuntu-arm64-deb]: https://github.com/LiWeny16/rk-serial-releases/releases/download/v3.25.0/rk-serial_3.25.0_arm64.deb
