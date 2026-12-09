@@ -1,0 +1,12 @@
+{
+    "schema":  1,
+    "releases":  [
+                     {
+                         "chip":  "RK2118",
+                         "model":  "RK2118_WATCH_EMMC",
+                         "version":  "3.2.48",
+                         "bytes":  6078993,
+                         "sha256":  "aec52e82f7ece6f79985c0c7c20cf6b0e00d77a26ad85d75ecc65bebfeaf6abf"
+                     }
+                 ]
+}
